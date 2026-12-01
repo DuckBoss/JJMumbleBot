@@ -1,3 +1,9 @@
+## :warning: Development Status
+This project is actively being reworked here as the Mumimo project: [Mumimo lives on Codeberg](https://codeberg.org/DuckHuggles/mumimo)<br>
+The current version should still be functional for legacy users, but all new bugs/issues are being worked on in the reworked project.
+
+<br>
+
 # JJMumbleBot
 <h4 align="center">A plugin-based All-In-One mumble bot solution in python 3.9+ with extensive features and support for custom plugins.</h4>
 <p align="center">
@@ -7,11 +13,6 @@
 <p align="center">
   :mailbox: <b>How to reach me:</b> <a href="mailto:me@duckhuggles.com" alt="me@duckhuggles.com">me@duckhuggles.com</a><br>
 </p>
-
-
-  ## Development Status
-  This project is actively being reworked here as the Mumimo project: [Mumimo](https://github.com/DuckBoss/Mumimo)<br>
-  The current version should still be functional for legacy users, but all new bugs/issues are being worked on in the reworked project.
 
   ## Features  🔥
 
